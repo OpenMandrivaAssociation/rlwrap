@@ -7,6 +7,11 @@ Group:          Text tools
 License:        GPL
 URL:            https://utopia.knoware.nl/~hlub/rlwrap/
 Source0:        http://utopia.knoware.nl/~hlub/rlwrap/rlwrap-%{version}.tar.gz
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:  pkgconfig(ncurses)
 BuildRequires:  readline-devel
 
