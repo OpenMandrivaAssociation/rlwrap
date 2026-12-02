@@ -1,11 +1,11 @@
 Name:           rlwrap
 Version:        0.37
-Release:        2
+Release:        3
 Epoch:          0
 Summary:        Readline wrapper
 Group:          Text tools
 License:        GPL
-URL:            https://utopia.knoware.nl/~hlub/rlwrap/
+URL:            https://github.com/hanslub42/rlwrap
 Source0:        http://utopia.knoware.nl/~hlub/rlwrap/rlwrap-%{version}.tar.gz
 BuildRequires:	autoconf
 BuildRequires:	automake
